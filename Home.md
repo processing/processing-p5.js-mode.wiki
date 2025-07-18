@@ -1,0 +1,1 @@
+Scratchpad for software architecture, ideas, and comparisons of approaches.
