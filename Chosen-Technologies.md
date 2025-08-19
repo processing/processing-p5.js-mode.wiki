@@ -1,6 +1,6 @@
 # Node Package Management
 
-We need a robust, fast, and space-saving package manager to allow p5.js mode users to install arbitrary external Node packages. We also want to store the central Electron dependency just once, regardless how many sketches a user creates and edits. Anything will blow space requirements out of proportion.
+We need a robust, fast, and space-saving package manager to allow p5.js mode users to install arbitrary external Node packages. We also want to store the central Electron dependency just once, regardless how many sketches a user creates and edits. Anything else will blow space requirements out of proportion.
 
 ## Technologies Considered
 
@@ -18,6 +18,7 @@ We need a robust, fast, and space-saving package manager to allow p5.js mode use
   * Cons:
     * complex and bloated configuration
     * unclear whether PnP works for all kinds of packages
+  * Yarn with PnP is a strong runner-up that I will keep on my radar; I will concentrate on interfacing with `pnpm`, though, both because of time restrictions and because `pnpm` presents itself as that strong
 * `pnpm` ✅
   * Pros:
     * main motivation is saving space
@@ -30,7 +31,9 @@ We need a robust, fast, and space-saving package manager to allow p5.js mode use
 
 ## PNPM
 
-* Core mechanic: saving space by storing dependencies and version diffs in a central (configurable) content-addressable store
+https://pnpm.io
+
+* Core mechanic: [saving space](https://pnpm.io/motivation#saving-disk-space) by storing dependencies and version diffs in a central (configurable) content-addressable store
 * Gotcha: `node_modules` file structure is non-flat and only exposes explicit dependencies, i.e. a transitive dependency C in case of A → B → C is not automatically importable when A only explicitly lists B as dependency
   * This clean approach is by design
   * Fix by adding C as an explicit dependency or work around by hoisting C to top level of `node_modules` (same as how `npm` does it)
