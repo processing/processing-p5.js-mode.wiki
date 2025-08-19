@@ -3,6 +3,7 @@
 - [x] Run and stop sketch from the editor
 - [ ] Launch devtools from button in the editor (**deferred**)
 - [ ] Toggle to enable/disable hot-reload (running sketch is updated as soon as code changes, without stopping/re-running sketch manually, **deferred**)
+  - Looked into different ways to hot-reload main/renderer files via `electron-reload` and `electron-vite`
 - [ ] Proper editor support (**deferred**)
   - [ ] Syntax highlighting
   - [ ] Auto-completion
