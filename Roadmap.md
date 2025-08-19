@@ -1,0 +1,12 @@
+- [x] Wrap p5.js sketches in Electron
+- [x] Access Node.js functionality
+- [x] Run and stop sketch from the editor
+- [ ] Launch devtools from button in the editor (**deferred**)
+- [ ] Toggle to enable/disable hot-reload (running sketch is updated as soon as code changes, without stopping/re-running sketch manually, **deferred**)
+- [ ] Proper editor support (**deferred**)
+  - [ ] Syntax highlighting
+  - [ ] Auto-completion
+  - [ ] Error highlighting
+- [ ] Download npm packages ⭐
+- [ ] Export p5 sketches to standalone apps (September)
+- [ ] Typescript support for sketches?
